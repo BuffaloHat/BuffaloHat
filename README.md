@@ -43,13 +43,13 @@ Python · SQL · dbt · Jupyter · Prefect · DuckDB · PostgreSQL · Snowflake 
 MicroStrategy · Tableau · Metabase · BusinessObjects · Power BI · Alteryx
 
 **AI / LLM Systems:**
-RAG · Hybrid RAG · GraphRAG · Agents · Multi-Agent Workflows · Prompt & Context Engineering · Rubric-Scored Evals · Text-to-SQL · LLM-as-Judge · Regression Gates
+RAG · Hybrid RAG · GraphRAG · Agents · Multi-Agent Workflows · Prompt & Context Engineering · Rubric-Scored Evals · Text-to-SQL · LLM-as-Judge · Regression Gates · LLM Fine-Tuning (LoRA, DPO)
 
 **Retrieval, Vectors & Models:**
 Qdrant · Pinecone · Chroma · Neo4j · BM25 · Cross-Encoder Reranking · Ollama · Nomic embeddings · Essentia audio features
 
 **Frameworks & Tooling:**
-LangChain · LangGraph · LangSmith · Streamlit · Claude Code · Docker · Git · Arize Phoenix · Langfuse · OpenTelemetry · OpenInference
+LangChain · LangGraph · LangSmith · Streamlit · Claude Code · Docker · Git · Arize Phoenix · Langfuse · OpenTelemetry · OpenInference · Hugging Face · RunPod
 
 </td>
 </tr>
